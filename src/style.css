@@ -1,0 +1,143 @@
+/* Base application styles */
+.root {
+    -fx-font-family: 'Segoe UI', 'Helvetica Neue', 'Outfit', sans-serif;
+}
+
+/* Stunning gradient background */
+.main-bg {
+    -fx-background-color: linear-gradient(to bottom right, #0F172A, #1E1B4B, #3B0764);
+}
+
+/* Glassmorphic card styling */
+.glass-card {
+    -fx-background-color: rgba(30, 41, 59, 0.75);
+    -fx-background-radius: 16px;
+    -fx-border-color: rgba(255, 255, 255, 0.12);
+    -fx-border-radius: 16px;
+    -fx-border-width: 1px;
+    -fx-effect: dropshadow(three-pass-box, rgba(0, 0, 0, 0.5), 32, 0, 0, 16);
+    -fx-padding: 40px;
+    -fx-max-width: 420px;
+}
+
+/* Typography styles */
+.form-title {
+    -fx-text-fill: #F8FAFC;
+    -fx-font-size: 26px;
+    -fx-font-weight: bold;
+}
+
+.form-subtitle {
+    -fx-text-fill: #94A3B8;
+    -fx-font-size: 13px;
+}
+
+.input-label {
+    -fx-text-fill: #CBD5E1;
+    -fx-font-size: 12px;
+    -fx-font-weight: bold;
+}
+
+/* Form Input controls */
+.text-field, .password-field {
+    -fx-background-color: rgba(15, 23, 42, 0.6);
+    -fx-background-insets: 0;
+    -fx-background-radius: 8px;
+    -fx-border-color: rgba(255, 255, 255, 0.08);
+    -fx-border-radius: 8px;
+    -fx-border-width: 1.5px;
+    -fx-text-fill: #F8FAFC;
+    -fx-padding: 11px 14px;
+    -fx-font-size: 14px;
+    -fx-transition: border-color 0.2s, effect 0.2s;
+}
+
+.text-field:focused, .password-field:focused {
+    -fx-border-color: #6366F1;
+    -fx-effect: dropshadow(three-pass-box, rgba(99, 102, 241, 0.5), 10, 0, 0, 0);
+}
+
+/* Primary call to action button with gradient */
+.primary-button {
+    -fx-background-color: linear-gradient(to right, #6366F1, #8B5CF6);
+    -fx-background-radius: 8px;
+    -fx-text-fill: white;
+    -fx-font-size: 14px;
+    -fx-font-weight: bold;
+    -fx-padding: 12px 24px;
+    -fx-cursor: hand;
+    -fx-transition: background-color 0.2s, transform 0.1s;
+}
+
+.primary-button:hover {
+    -fx-background-color: linear-gradient(to right, #4F46E5, #7C3AED);
+}
+
+.primary-button:pressed {
+    -fx-background-color: linear-gradient(to right, #4338CA, #6D28D9);
+    -fx-scale-x: 0.98;
+    -fx-scale-y: 0.98;
+}
+
+/* Hyperlinks / Navigation links */
+.link-button {
+    -fx-background-color: transparent;
+    -fx-text-fill: #818CF8;
+    -fx-font-size: 13px;
+    -fx-underline: false;
+    -fx-cursor: hand;
+    -fx-padding: 0;
+}
+
+.link-button:hover {
+    -fx-text-fill: #A5B4FC;
+    -fx-underline: true;
+}
+
+/* Feedback message labels */
+.error-message {
+    -fx-text-fill: #EF4444;
+    -fx-font-size: 12px;
+    -fx-font-weight: bold;
+    -fx-wrap-text: true;
+}
+
+.success-message {
+    -fx-text-fill: #22C55E;
+    -fx-font-size: 12px;
+    -fx-font-weight: bold;
+    -fx-wrap-text: true;
+}
+
+.warning-message {
+    -fx-text-fill: #F59E0B;
+    -fx-font-size: 12px;
+    -fx-font-weight: bold;
+    -fx-wrap-text: true;
+}
+
+/* Password strength meter indicators */
+.strength-meter {
+    -fx-background-color: rgba(255, 255, 255, 0.1);
+    -fx-background-radius: 4px;
+    -fx-min-height: 5px;
+    -fx-max-height: 5px;
+}
+
+.strength-bar {
+    -fx-background-radius: 4px;
+    -fx-min-height: 5px;
+    -fx-max-height: 5px;
+}
+
+.strength-bar-weak {
+    -fx-background-color: #EF4444;
+}
+
+.strength-bar-medium {
+    -fx-background-color: #F59E0B;
+}
+
+.strength-bar-strong {
+    -fx-background-color: #22C55E;
+}

@@ -27,11 +27,11 @@ import java.util.regex.Pattern;
  * Initializes core services, configures the primary window stage, 
  * loads the application styles, and displays the main graphical user interface.
  */
-public class App extends Application {
+public class Main extends Application {
     /**
-     * Default constructor for App.
+     * Default constructor for Main.
      */
-    public App() {
+    public Main() {
         super();
     }
 

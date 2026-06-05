@@ -1,1 +1,1 @@
-moduleSearchIndex = [{"l":"com.security"}];updateSearchResults();
+moduleSearchIndex = [];updateSearchResults();

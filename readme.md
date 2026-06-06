@@ -4,11 +4,24 @@ A JavaFX GUI application designed in a modular, secure, and single-file containe
 
 ---
 
+## Group 5 Members
+
+| Name | Registration Number |
+| :--- | :--- |
+| HAMZA ABBA BALARABE | CIS/STE/23/1047 |
+| Abubakar Ibrahim aliyu | CIS/STE/23/1048 |
+| Musa mustapha isa | CIS/STE/23/1046 |
+| Dawud Maina Muhammad | CIS/STE/23/1053 |
+| KABIR JAMILU MUSA | CIS/STE/23/1051 |
+| Rahma Umar | CIS/STE/23/1055 |
+
+---
+
 ## Technical Architecture & Features
 
 ### 1. Unified Modular Codebase
-All classes and interface contracts are housed cleanly inside [App.java](file:///c:/javaGUI/Security%20system%20module/src/com/security/gui/App.java) in the `com.security.gui` package:
-- **`App`**: Application lifecycle manager and entry point.
+All classes and interface contracts are housed cleanly inside [Main.java](file:///c:/javaGUI/Security%20system%20module/src/Main.java) in the default package:
+- **`Main`**: Application lifecycle manager and entry point.
 - **`SecurityService` & `SecurityServiceImpl`**: Business logic contracts and cryptography engine.
 - **`StorageService`**: Text-based persistence with atomic temp-write safety.
 - **`User`**: Core domain user profile and lockout tracking model.

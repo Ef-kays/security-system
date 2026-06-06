@@ -8,12 +8,12 @@ A JavaFX GUI application designed in a modular, secure, and single-file containe
 
 | Name | Registration Number |
 | :--- | :--- |
-| HAMZA ABBA BALARABE | CIS/STE/23/1047 |
-| Abubakar Ibrahim aliyu | CIS/STE/23/1048 |
-| Musa mustapha isa | CIS/STE/23/1046 |
-| Dawud Maina Muhammad | CIS/STE/23/1053 |
-| KABIR JAMILU MUSA | CIS/STE/23/1051 |
-| Rahma Umar | CIS/STE/23/1055 |
+| Rahma Umar | CIS/STE/23/1046 |
+| Dawud Maina Muhammad | CIS/STE/23/1047 |
+| Musa mustapha isa | CIS/STE/23/1048 |
+| HAMZA ABBA BALARABE | CIS/STE/23/1051 |
+| KABIR JAMILU MUSA | CIS/STE/23/1053 |
+| Abubakar Ibrahim aliyu | CIS/STE/23/1055 |
 
 ---
 

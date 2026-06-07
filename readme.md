@@ -11,6 +11,7 @@ A JavaFX GUI application designed in a modular, secure, and single-file containe
 | Rahma Umar | CIS/STE/23/1046 |
 | Dawud Maina Muhammad | CIS/STE/23/1047 |
 | Musa mustapha isa | CIS/STE/23/1048 |
+| Lamis Ibrahim | CIS/STE/23/1049 |
 | HAMZA ABBA BALARABE | CIS/STE/23/1051 |
 | KABIR JAMILU MUSA | CIS/STE/23/1053 |
 | Abubakar Ibrahim aliyu | CIS/STE/23/1055 |
@@ -65,18 +66,4 @@ Once completed, the documentation can be viewed by opening the following file in
 
 ---
 
-## Pushing to GitHub
 
-To submit your code and specifications to your class representative on Group 5, follow these steps:
-
-1. **Create a remote repository** on your GitHub account (e.g., `security-system-module`).
-2. **Add the remote origin** to this initialized local Git repository:
-   ```bash
-   git remote add origin https://github.com/YOUR_USERNAME/YOUR_REPOSITORY.git
-   ```
-3. **Rename the default branch** to main and push:
-   ```bash
-   git branch -M main
-   git push -u origin main
-   ```
-4. **Copy the link** of your repository and send it to your Group 5 class representative.
